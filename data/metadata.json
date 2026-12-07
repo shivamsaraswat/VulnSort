@@ -1,7 +1,7 @@
 {
-  "last_fetch": "2026-12-06T15:16:32.529751Z",
-  "catalog_version": "2026.12.04",
-  "date_released": "2026-12-04T18:49:17.5459Z",
-  "vulnerability_count": 1814,
-  "data_updated": false
+  "last_fetch": "2026-12-07T18:30:34.343633Z",
+  "catalog_version": "2026.12.07",
+  "date_released": "2026-12-07T17:52:49.0146Z",
+  "vulnerability_count": 1815,
+  "data_updated": true
 }
